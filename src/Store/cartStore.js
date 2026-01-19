@@ -1,6 +1,5 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
-import cart from "../Components/Cart/Cart" 
 
 const useCartStore = create(
   persist(

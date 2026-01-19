@@ -1,6 +1,6 @@
+import react from "react";
 import useCartStore from "../../Store/cartStore";
 import "./Cart.css"
-import PRODUCTS from "../Shop/Shop"
 
 function Cart() {
   const cart = useCartStore((state) => state.cart);

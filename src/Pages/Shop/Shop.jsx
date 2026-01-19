@@ -1,4 +1,3 @@
-import React from "react";
 import ProductCard from "../../Components/ProductCard/ProductCard";
 import "./Shop.css"
 import naxe from "../../Assets/naxe.png"

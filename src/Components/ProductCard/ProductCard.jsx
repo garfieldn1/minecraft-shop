@@ -1,9 +1,7 @@
-import React from "react";
 import useCartStore from "../../Store/cartStore";
 import "./ProductCard.css"
 
 function ProductCard({ product }) {
-  // faqat addToCart funksiyasini olish
   const addToCart = useCartStore((state) => state.addToCart);
 
   
