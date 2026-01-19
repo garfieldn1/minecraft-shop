@@ -1,0 +1,92 @@
+.white {
+    color: white;
+}
+
+.whitename {
+    color: orange;
+}
+
+.whiteprice {
+    color: #0e8543;
+}
+
+.cdiv {
+    margin-left: 60px;
+    background: #212121;
+    color: #F8FAFC;
+    padding: 20px;
+    /* border: 2px solid #22C55E; */
+    border-radius: 6px;
+    text-align: center;
+    transition: all 0.3s;
+    cursor: pointer;
+    width: 360px;
+}
+
+.rcart {
+    color: #373737;
+    background: #aba09c;
+    border-top: 3px solid #ede5e2;
+    border-left: 3px solid #ede5e2;
+    border-right: 3px solid #3d3938;
+    border-bottom: 3px solid #3d3938;
+    cursor: pointer;
+    padding: 5px;
+    transition: all 0.3s;
+}
+
+.rcart:hover {
+    background: #EF4444;
+    border-top: 3px solid #ff7979;
+    border-left: 3px solid #ff7979;
+    border-right: 3px solid #671500;
+    border-bottom: 3px solid #671500;
+    color: #ffffff;
+    transform: scale(1.07)
+}
+
+.clear {
+    position: absolute;
+    margin-top: 60px;
+    margin-left: 60px;
+    width: 100px;
+    height: 30px;
+    color: #373737;
+    background: #aba09c;
+    border-top: 3px solid #ede5e2;
+    border-left: 3px solid #ede5e2;
+    border-right: 3px solid #3d3938;
+    border-bottom: 3px solid #3d3938;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.clear:hover {
+    background: #EF4444;
+    border-top: 3px solid #ff7979;
+    border-left: 3px solid #ff7979;
+    border-right: 3px solid #671500;
+    border-bottom: 3px solid #671500;
+    color: #ffffff;
+    transform: scale(1.07)
+}
+
+.fclear:hover {
+    background: #0e8543;
+    border-top: 3px solid #5fab85;
+    border-left: 3px solid #5fab85;
+    border-right: 3px solid #005a2a;
+    border-bottom: 3px solid #005a2a;
+    color: white;
+    transform: scale(1.07);
+    transition: all 0.3s;
+}
+
+.fclear:active {
+  transform: scale(0.95);
+}
+
+.df {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}

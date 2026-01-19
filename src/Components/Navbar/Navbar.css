@@ -1,0 +1,79 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #212121;
+}
+
+.navbar-big {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 60px;
+    font-size: 16px;
+    background-color: #212121;
+}
+
+.minelogo {
+    width: 250px;
+    height: 45px;
+}
+
+.mine-links {
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 140px;
+}
+
+.minelink {
+    font-size: 20px;
+    color: #c6c6c6;
+    text-decoration: none;
+    /* font-family: var(--mc-default--fontlist); */
+    font-weight: 545;
+}
+
+.minelink:hover {
+    color: #4CAF50;
+}
+
+.pro {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 5px;
+    cursor: pointer;
+    color: #373737;
+    background: #aba09c;
+    border-top: 3px solid #ede5e2;
+    border-left: 3px solid #ede5e2;
+    border-right: 3px solid #3d3938;
+    border-bottom: 3px solid #3d3938;
+}
+
+.pro:active {
+    transform: scale(0.92);
+}
+
+.pro h2 {
+    color: white;
+    font-size: 19px;
+    font-weight: 550;
+}
+
+.user {
+    width: 19px;
+    height: 19px;
+}
+
+.cartlenth{
+    font-size: 18px;
+}

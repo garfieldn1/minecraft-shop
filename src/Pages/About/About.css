@@ -1,0 +1,43 @@
+.about-page {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+  color: #e0e0e0;
+}
+
+.about-title {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #7CFC00; 
+}
+
+.about-text {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.about-section {
+  margin-bottom: 30px;
+}
+
+.about-section h2 {
+  color: #9acd32;
+  margin-bottom: 10px;
+}
+
+.about-section ul {
+  padding-left: 20px;
+}
+
+.about-section li {
+  margin-bottom: 6px;
+}
+
+.about-quote {
+  margin-top: 50px;
+  font-style: italic;
+  color: #aaa;
+  border-left: 3px solid #7CFC00;
+  padding-left: 15px;
+}

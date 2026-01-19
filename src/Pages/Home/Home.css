@@ -1,0 +1,48 @@
+.hbig {
+  padding-top: 100px;
+}
+
+.hdiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 60px;
+}
+
+.hdiv h1 {
+  font-size: 100px;
+  color: #c6c6c6;
+}
+
+.hdiv h3 {
+  font-size: 41px;
+  color: #c6c6c6;
+}
+
+.banner {
+  box-shadow: orange 0px 5px 100px;
+  border-radius: 10px;
+}
+
+.minebtn {
+  background: #0e8543;
+  border-top: 3px solid #5fab85;
+  border-left: 3px solid #5fab85;
+  border-right: 3px solid #005a2a;
+  border-bottom: 3px solid #005a2a;
+  color: #ffffff;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-family: sans-serif;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-top: 20px;
+}
+
+.minebtn:hover {
+  background-color: #43a047;
+}
+
+.minebtn:active {
+  transform: translateY(1px);
+}
